@@ -22,7 +22,7 @@
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{989e9c91-5e2e-4cae-b57a-315add93dd7c}</ProjectGuid>
-    <RootNamespace>ralib_as</RootNamespace>
+    <RootNamespace>raylib_as</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />

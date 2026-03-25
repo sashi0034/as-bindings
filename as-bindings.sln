@@ -7,7 +7,7 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "angelscript", "angelscript\
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "angelscript-addon", "angelscript-addon\angelscript-addon.vcxproj", "{793558E3-B370-4E07-9520-CC85C4128F6B}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ralib-as", "ralib-as\ralib-as.vcxproj", "{989E9C91-5E2E-4CAE-B57A-315ADD93DD7C}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "raylib-as", "raylib-as\raylib-as.vcxproj", "{989E9C91-5E2E-4CAE-B57A-315ADD93DD7C}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "raylib", "raylib-5.5\projects\VS2022\raylib\raylib.vcxproj", "{E89D61AC-55DE-4482-AFD4-DF7242EBC859}"
 EndProject
