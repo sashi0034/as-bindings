@@ -28,7 +28,7 @@ namespace
         }
     }
 
-    int runAngelScript()
+    void runAngelScript()
     {
         const auto engine = asbind20::make_script_engine();
 
@@ -41,36 +41,29 @@ namespace
 
         bool canReload{};
 
-        for (int step = 0; ; ++step)
+        // for (int step = 0; ; ++step)
         {
             CScriptBuilder builder{};
 
-            std::string moduleName{"my_script/delegate_test.as"};
-
-            if (step >= 1)
-            {
-                waitForFileChange(moduleName);
-            }
-
-            std::cout << "=== step " << step << " ===" << std::endl;
+            std::string moduleName{"my_script/my_script.as"};
 
             int r;
             r = builder.StartNewModule(engine, moduleName.c_str());
             if (r < 0)
             {
-                continue;
+                return;
             }
 
             r = builder.AddSectionFromFile(moduleName.c_str());
             if (r < 0)
             {
-                continue;
+                return;
             }
 
             r = builder.BuildModule();
             if (r < 0)
             {
-                continue;
+                return;
             }
 
             if (canReload)
@@ -124,6 +117,8 @@ namespace
 
 int main()
 {
+    runAngelScript();
+
     InitWindow(800, 450, "raylib [core] example - basic window");
 
     while (!WindowShouldClose())
