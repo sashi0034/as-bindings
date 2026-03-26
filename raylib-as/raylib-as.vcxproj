@@ -137,6 +137,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Bindings\ExplicitScriptBindings.cpp" />
     <ClCompile Include="HostTypes.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="ScriptBinder.cpp" />
@@ -155,6 +156,7 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Bindings\ExplicitScriptBindings.h" />
     <ClInclude Include="HostTypes.h" />
     <ClInclude Include="RefWrapper.h" />
     <ClInclude Include="ScriptBinder.h" />
